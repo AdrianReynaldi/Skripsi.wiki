@@ -10,14 +10,15 @@ Isi:
 
 1. Tabel jadwal Senin-Jumat, 8.00-17.00 seperti di XLS
 2. Setiap entri jadwal di tabel bisa diklik, akan membuka popup untuk edit
-3. Tombol "Tambah" membuka popup untuk menambah
+3. Tombol "Tambah" membuka modal untuk menambah
 4. Tombol "Export to XLS" untuk mengekspor ke XLS
 
 ### `/add`: Tambah Jadwal
 
 Parameter:
 
-* Date/time dalam format `YYYY-MM-DD HH:MM:SS` (SQL format) atau [UNIX Time](https://en.wikipedia.org/wiki/Unix_time)
+* Hari (1=Senin..5=Jumat)
+* Jam Mulai (7..16)
 * Durasi dalam jam
 * Jenis
 * Label
@@ -42,7 +43,8 @@ Parameter:
 Parameter:
 
 * id jadwal
-* Date/time dalam format `YYYY-MM-DD HH:MM:SS` (SQL format) atau [UNIX Time](https://en.wikipedia.org/wiki/Unix_time)
+* Hari (1=Senin..5=Jumat)
+* Jam Mulai (7..16)
 * Durasi dalam jam
 * Jenis
 * Label
